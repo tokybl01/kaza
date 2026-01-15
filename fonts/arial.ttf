@@ -1,0 +1,3 @@
+# Dans la méthode __init__ ou create_bulletin
+self.pdf.add_font('ArialUnicode', '', 'fonts/arial.ttf', uni=True)
+self.pdf.set_font('ArialUnicode', '', 10)
